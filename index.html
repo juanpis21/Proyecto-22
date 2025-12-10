@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyecto 22</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Proyecto 22</h1>
+        <p class="subtitle">Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi libero voluptatibus odit ab, totam alias quia neque iste reiciendis aperiam inventore quaerat laboriosam repellendus, provident tenetur, reprehenderit illum nobis excepturi?</p>
+
+        <div id="startScreen" class="card">
+            <h2>¿Listo para comenzar?</h2>
+            <button id="startBtn">Iniciar Quiz</button>
+        </div>
+        <div id="quizScreen" class="card" style="display:none;">
+            <h2 id="questionText"></h2>
+            <div id="answersContainer"></div>
+            <div class="timer">Tiempo restante: <span id="timer">60</span>s</div>
+        </div>
+        <div id="endScreen" class="card" style="display:none;">
+            <h2>Resultados Finales</h2>
+            <p>Puntaje final: <span id="finalScore"></span></p>
+            <div id="resultList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
